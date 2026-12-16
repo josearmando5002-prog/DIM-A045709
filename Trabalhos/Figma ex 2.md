@@ -35,9 +35,9 @@ No Figma há uma página para cada exercício, com o wireframe e o protótipo fi
 
 ### App C — Landing page
 
-**Progresso 1 — página completa em alta fidelidade**
+**Progresso 1 — alta fidelidade, antes de ligar o protótipo**
 
-<img src="https://github.com/user-attachments/assets/76ac156a-5a9d-498e-8c2f-f70f5de9322e" width="360" alt="Landing page completa em alta fidelidade">
+<img src="https://github.com/user-attachments/assets/a0e83a3a-cd53-45f1-877f-7a2fd2699547" width="288" alt="Landing page em alta fidelidade, antes do protótipo">
 
 **Progresso 2**
 
@@ -48,7 +48,7 @@ No Figma há uma página para cada exercício, com o wireframe e o protótipo fi
 <img src="https://github.com/user-attachments/assets/0f79ae98-e87a-41d7-9a3f-9942cea6b108" width="800" alt="Protótipo final da landing page">
 
 **Comentários sobre a evolução e solução final (App C):**
-- **Evolução (Progresso 1 → Progresso 2):** montei a página completa em alta fidelidade, com fotografias, oradores, programa e bilhetes, e corrigi os números de destaque, que ficaram esmagados na primeira versão. No Progresso 2 testei o protótipo: o overlay de compra aparecia só com o título (à esquerda) e corrigi-o para ajustar ao conteúdo (à direita).
+- **Evolução (Progresso 1 → Progresso 2):** montei a página completa em alta fidelidade, com fotografias, oradores, programa e bilhetes, ainda sem nenhuma ligação de protótipo (exportação real feita no fim dessa fase). Pelo caminho corrigi os números de destaque, que ficaram esmagados na primeira versão. No Progresso 2 testei o protótipo: o overlay de compra aparecia só com o título (à esquerda) e corrigi-o para ajustar ao conteúdo (à direita).
 - **Identidade (Protótipo Final):** fundo quase preto, laranja "filamento" e verde-lima "LED", com a fonte Space Grotesk nos títulos, para dar o ar de oficina maker. O logótipo do IPMAIA aparece no hero, nos apoios e no rodapé.
 - **Navegação (Protótipo Final):** a navbar fica fixa no topo e os links fazem scroll até cada secção. "Comprar" abre o overlay de compra.
 
@@ -64,7 +64,7 @@ No Figma há uma página para cada exercício, com o wireframe e o protótipo fi
 
 **Protótipo Final (Mobile)**
 
-<img src="https://github.com/user-attachments/assets/a8b684c5-ced9-498a-8e03-1de1532b5ab2" width="900" alt="Protótipo final: cartão QR, ementa, prato aberto, pedido e confirmação">
+<img src="https://github.com/user-attachments/assets/f9ace811-eeda-48a0-8732-e97727c61124" width="900" alt="Protótipo final: cartão QR, ementa, prato aberto, pedido e confirmação">
 
 **Comentários sobre a evolução e solução final (App D):**
 - **Evolução (Progresso 1 → Progresso 2):** na primeira versão hi-fi os separadores eram mais largos do que o ecrã e o rótulo dos alergénios mostrava o valor errado. Ao testar o protótipo, a barra de separadores ficava transparente e tapava os títulos (à esquerda). Corrigi com fundo creme, uma linha por baixo e mais margem em cada secção (à direita).
@@ -75,5 +75,5 @@ No Figma há uma página para cada exercício, com o wireframe e o protótipo fi
 
 - **Fotografias** (oficina, oradores, pratos, fino e bifana): geradas com a ferramenta de IA de imagens do Figma logo nada doque está apresentado é real
 - **Logótipo IPMAIA:** retirado do Manual de Marca do IPMAIA fornecido pelo professor.
-- **Código QR do cartão de mesa:** imagem PNG retirada de https://commons.wikimedia.org/wiki/File:Rickrolling_QR_code.png.
+- **Código QR do cartão de mesa:** gerado por mim, em imagem PNG, a partir do link do protótipo da ementa. Ao lê-lo com o telemóvel abre a ementa (protótipo D).
 - Os nomes, preços, patrocinadores e contactos são fictícios.
